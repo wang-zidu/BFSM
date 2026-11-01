@@ -37,9 +37,9 @@ python3.12 environment/setup.py --profile all --modules 03 04 \
   --prefix /path/to/env/bfsm --cache-dir /path/to/cache/bfsm --cuda-arch 12.0
 ```
 
-Module 04 includes its module 01 and module 03 dependencies automatically. Selecting code does not install every external capability: the complete photo-plus-Plan workflow needs registration and image capabilities, or `--profile all`. Omit `--modules` to install all local packages. Editable packages locate their checkout automatically. Standard venv activation does not set `BFSM_ROOT`; explicitly use `export BFSM_ROOT="$PWD"` from the repository root when selecting that checkout's assets/data. Set it to the checkout path for wheel installations or an explicit project location when running elsewhere.
+Module 02 includes module 05 for FLAME visualization; module 03 includes module 02 and its dependencies; module 04 additionally includes modules 01 and 03. Selecting code does not install every external capability: the complete photo-plus-Plan workflow needs registration and image capabilities, or `--profile all`. Omit `--modules` to install all local packages. Editable packages locate their checkout automatically. Standard venv activation does not set `BFSM_ROOT`; explicitly use `export BFSM_ROOT="$PWD"` from the repository root when selecting that checkout's assets/data. Set it to the checkout path for wheel installations or an explicit project location when running elsewhere.
 
-For an already compatible environment, manually install the root plus chosen module directories with `python -m pip install -e . -e modules/03_image_reconstruction`. Include module 01 and module 03 when manually installing module 04. Installing the editable code is separate from downloading model/provider assets.
+For an already compatible environment, manually install module 03 and its local dependencies with `python -m pip install -e . -e modules/05_applications -e modules/02_morphable_models -e modules/03_image_reconstruction`. To include module 04, add `-e modules/01_topology_and_modeling -e modules/04_postoperative` to the same command. Installing the editable code is separate from downloading model/provider assets.
 
 ## Smaller environments by capability
 

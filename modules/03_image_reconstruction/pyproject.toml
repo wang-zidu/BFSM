@@ -15,4 +15,4 @@ where = ["src"]
 "*" = ["*.toml", "*.npz", "*.txt", "**/*.toml"]
 
 [tool.bfsm]
-requires-modules = ["02_morphable_models"]
+requires-modules = ["02"]
