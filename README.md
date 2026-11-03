@@ -82,7 +82,7 @@ Use native BFSM models in FLAME facial topology, fit an external FLAME model to 
 
 ## License
 
-BFSM is provided under the [BFSM Research License](LICENSE) for noncommercial research and testing. It does not permit medical/clinical use. Third-party components and externally obtained models retain their own terms; see [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
+Our work is provided under the [License](LICENSE) for noncommercial research and testing. It does not permit medical/clinical use. Third-party components and externally obtained models retain their own terms; see [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
 
 ## Citation
 
